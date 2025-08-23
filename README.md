@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Hector Pena
 ====================================================================================================================================
 
-Software Enginer
+Software Engineer
 ------------------
 
 I'm a Frontend Software Engineer with a strong passion for building web applications that deliver exceptional user experiences. After transitioning from a career in sales, I now leverage my communication and problem-solving skills to build collaborative, user-focused applications that make a real impact.
